@@ -350,6 +350,7 @@ a:hover {
         font-weight: normal;
         line-height: 1.5;
         padding-right: 30px;
+        text-wrap: balance;
     }
     .result h3 > span {
         font-family: inherit;
@@ -372,7 +373,10 @@ a:hover {
         background-image: linear-gradient(var(--sun), var(--sun));
     }
     .result:nth-of-type(5) span {
-        background-image: linear-gradient(var(--guava), var(--guava));
+        background-image: linear-gradient(var(--ice), var(--ice));
+    }
+    .result:nth-of-type(6) span {
+        background-image: linear-gradient(var(--spring), var(--spring));
     }
 
 #work {
